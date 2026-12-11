@@ -19,7 +19,14 @@ I'm open to entry-level data analyst, BI and analytics engineering roles.
 
 ## Toolkit
 
-- Analysis and BI: Power BI (DAX, Power Query), Tableau, Excel (VBA, PivotTables), Looker Studio
-- Data and pipelines: SQL (PostgreSQL, BigQuery), dbt, Supabase, pg_cron, REST APIs, OAuth 2.0, GitHub Actions
-- Code: Python (pandas), TypeScript, Next.js, Django, Firebase, MicroPython
-- Automation: Power Automate, Power Apps, SharePoint
+- Analysis and BI: Power BI (DAX, Power Query, PBIP/TMDL), Excel (PivotTables, slicers, XLOOKUP, VBA), Tableau, Looker Studio
+- Data modelling and warehousing: SQL (PostgreSQL, BigQuery, DuckDB), dbt Core (tests, snapshots, incremental models, docs), raw/staging/mart ELT layers
+- Python for data: pandas, scikit-learn, Jupyter, matplotlib, requests, BeautifulSoup, Playwright and yt-dlp for scraping, pytest
+- Data sources and APIs: YouTube Data and Analytics APIs, Instagram Graph API, TikTok Business API, Google Calendar API, OAuth 2.0, REST APIs
+- Pipelines and scheduling: GitHub Actions, pg_cron, Supabase Edge Functions (Deno), Google Apps Script, n8n
+- Web development: TypeScript, JavaScript, Next.js, React, Tailwind CSS, shadcn/ui, Zod, Django, HTML and CSS
+- Databases and backend: Supabase (Postgres, Auth, Storage, row-level security), Firebase
+- Hosting and DevOps: Vercel, Cloudflare Workers and R2, GitHub Pages, Google Cloud (IAM, Workload Identity Federation), Docker, Git
+- Testing and security: Vitest, pytest, dbt tests, sqlfluff, ESLint, axe-core, CodeQL, gitleaks, OSV-Scanner
+- Automation and AI: Power Automate, Power Apps, SharePoint, Telegram Bot API, DeepSeek API, Claude Code
+- Hardware: ESP32 (MicroPython), Arduino (C++)
